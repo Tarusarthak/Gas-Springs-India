@@ -4,8 +4,8 @@ import { PRODUCTS } from '@/lib/products';
 
 export default function HomePage() {
   const featured = PRODUCTS.slice(0, 6);
-  const categories = [...new Set(PRODUCTS.map(p => p.category))];
-
+  const categories = Array.from(new Set(PRODUCTS.map(p => p.category)));
+  
   return (
     <div className="overflow-hidden">
       {/* HERO */}

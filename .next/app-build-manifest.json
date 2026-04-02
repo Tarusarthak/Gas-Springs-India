@@ -1,45 +1,68 @@
 {
   "pages": {
-    "/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/page.js"
+    "/calculator/page": [
+      "static/chunks/webpack-776c46cd3058c249.js",
+      "static/chunks/fd9d1056-99698e2e9c7f3a30.js",
+      "static/chunks/23-959a35c78a95ac97.js",
+      "static/chunks/main-app-8dd6f589c971262d.js",
+      "static/chunks/231-695d3ba05747934e.js",
+      "static/chunks/app/calculator/page-6bbc3b538799f30b.js"
     ],
     "/layout": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/css/app/layout.css",
-      "static/chunks/app/layout.js"
+      "static/chunks/webpack-776c46cd3058c249.js",
+      "static/chunks/fd9d1056-99698e2e9c7f3a30.js",
+      "static/chunks/23-959a35c78a95ac97.js",
+      "static/chunks/main-app-8dd6f589c971262d.js",
+      "static/css/b423e7fd7f5ef994.css",
+      "static/chunks/231-695d3ba05747934e.js",
+      "static/chunks/app/layout-3f7db0c4e83fc174.js"
     ],
     "/not-found": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/not-found.js"
+      "static/chunks/webpack-776c46cd3058c249.js",
+      "static/chunks/fd9d1056-99698e2e9c7f3a30.js",
+      "static/chunks/23-959a35c78a95ac97.js",
+      "static/chunks/main-app-8dd6f589c971262d.js",
+      "static/chunks/231-695d3ba05747934e.js",
+      "static/chunks/app/not-found-e07698bf56118d6d.js"
     ],
-    "/_not-found/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/_not-found/page.js"
+    "/page": [
+      "static/chunks/webpack-776c46cd3058c249.js",
+      "static/chunks/fd9d1056-99698e2e9c7f3a30.js",
+      "static/chunks/23-959a35c78a95ac97.js",
+      "static/chunks/main-app-8dd6f589c971262d.js",
+      "static/chunks/231-695d3ba05747934e.js",
+      "static/chunks/app/page-cef5f0d46d6192e2.js"
     ],
     "/products/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/products/page.js"
+      "static/chunks/webpack-776c46cd3058c249.js",
+      "static/chunks/fd9d1056-99698e2e9c7f3a30.js",
+      "static/chunks/23-959a35c78a95ac97.js",
+      "static/chunks/main-app-8dd6f589c971262d.js",
+      "static/chunks/231-695d3ba05747934e.js",
+      "static/chunks/app/products/page-2cb8968febfe4065.js"
     ],
-    "/calculator/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/calculator/page.js"
+    "/_not-found/page": [
+      "static/chunks/webpack-776c46cd3058c249.js",
+      "static/chunks/fd9d1056-99698e2e9c7f3a30.js",
+      "static/chunks/23-959a35c78a95ac97.js",
+      "static/chunks/main-app-8dd6f589c971262d.js",
+      "static/chunks/app/_not-found/page-3fb1e6d314c2d9fd.js"
     ],
     "/about/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/about/page.js"
+      "static/chunks/webpack-776c46cd3058c249.js",
+      "static/chunks/fd9d1056-99698e2e9c7f3a30.js",
+      "static/chunks/23-959a35c78a95ac97.js",
+      "static/chunks/main-app-8dd6f589c971262d.js",
+      "static/chunks/231-695d3ba05747934e.js",
+      "static/chunks/app/about/page-e997a1c26c57d830.js"
     ],
     "/products/[sku]/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/products/[sku]/page.js"
+      "static/chunks/webpack-776c46cd3058c249.js",
+      "static/chunks/fd9d1056-99698e2e9c7f3a30.js",
+      "static/chunks/23-959a35c78a95ac97.js",
+      "static/chunks/main-app-8dd6f589c971262d.js",
+      "static/chunks/231-695d3ba05747934e.js",
+      "static/chunks/app/products/[sku]/page-bbc346fda3004ab2.js"
     ]
   }
 }
